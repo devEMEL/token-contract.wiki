@@ -1,0 +1,4 @@
+Welcome to the token-contract wiki!
+
+
+The smart contract written in PyTeal programming language called asset.py is constructed  to handle an "Asset" class, which allows the creation, transfer, and management of an asset on the Algorand blockchain. The contract uses the beaker library to define the Application and AccountStateValue and implements functions such as create_token, transfer_to_creator, optin_asset, get_asset_id, and get_asset_from_faucet to perform various actions related to the asset. The contract also uses the InnerTxnBuilder to execute Algorand transactions, such as AssetConfig and AssetTransfer.
